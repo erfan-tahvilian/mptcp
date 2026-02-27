@@ -10,22 +10,6 @@ module creates and coordinates multiple TCP subflows via a coupled manager.
 
 ---
 
-## Reference
-
-Biswal, S. P., Chatterjee, A., Alanam, K., & Patel, S. (2025, March). *Performance Analysis of Multipath TCP Congestion Control Algorithms.*  
-In **2025 IEEE 14th International Conference on Communication Systems and Network Technologies (CSNT)**, pp. 1205–1209. IEEE.
-
----
-
-## Repository
-
-Source code (GitHub):
-```text
-https://github.com/erfan-tahvilian/mptcp
-```
-
----
-
 ## Contents
 
 ```text
@@ -56,7 +40,7 @@ scratch/paper_topology_mptcp.cc  Main scenario + metrics + CSV tracing (cwnd/sst
 - **ns-3.46.1** toolchain (CMake, Ninja, C++ compiler)
 - Standard ns-3 dependencies
 
-### Plotting (optional)
+### Plotting
 - Python 3
 - `pandas`, `matplotlib`
 
@@ -187,7 +171,7 @@ results/
 
 ---
 
-## Plotting from CSV (Optional)
+## Plotting from CSV
 
 Create a Python virtual environment and install dependencies:
 
